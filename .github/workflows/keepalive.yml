@@ -1,8 +1,8 @@
 name: Keepalive WILL Arte 3D
 
+# UTC; o mínimo do GitHub Actions é a cada 5 minutos (pode atrasar alguns minutos)
 on:
   schedule:
-    # UTC; o mínimo do GitHub Actions é a cada 5 minutos (pode atrasar alguns)
     - cron: '*/5 * * * *'
   workflow_dispatch:
 
